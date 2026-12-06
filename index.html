@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CPIT-405 Lab 7 - Unsplash Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Photo Search</h1>
+        <p class="sub">Lab 7 &middot; Unsplash API &middot; Fahad Saeed Alshehri (2338900)</p>
+    </header>
+
+    <form id="search-form">
+        <input type="text" id="query" placeholder="Search photos, e.g. Jeddah, desert, coffee" autocomplete="off">
+
+        <fieldset class="methods">
+            <legend>Request with</legend>
+            <label><input type="radio" name="method" value="xhr" checked> XHR</label>
+            <label><input type="radio" name="method" value="fetch"> fetch + promises</label>
+            <label><input type="radio" name="method" value="async"> async / await</label>
+        </fieldset>
+
+        <button type="submit">Search</button>
+    </form>
+
+    <p id="status"></p>
+    <div id="results"></div>
+
+    <div id="viewer" hidden>
+        <figure>
+            <img id="viewer-img" src="" alt="">
+            <figcaption id="viewer-caption"></figcaption>
+        </figure>
+        <p class="hint">Press Esc or click outside the photo to close</p>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

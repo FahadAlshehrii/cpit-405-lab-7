@@ -1,0 +1,147 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 32px 5vw;
+    font-family: "Trebuchet MS", Helvetica, sans-serif;
+    background: #fafaf7;
+    color: #222;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+    letter-spacing: -0.5px;
+}
+
+.sub {
+    margin: 4px 0 24px;
+    color: #777;
+    font-size: 14px;
+}
+
+#search-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}
+
+#query {
+    flex: 1 1 320px;
+    padding: 12px 14px;
+    font-size: 16px;
+    border: 2px solid #222;
+    border-radius: 0;
+}
+
+#query:focus {
+    outline: none;
+    border-color: #0b6e4f;
+}
+
+.methods {
+    display: flex;
+    gap: 14px;
+    border: 1px solid #ccc;
+    padding: 6px 12px;
+    margin: 0;
+    font-size: 14px;
+}
+
+.methods legend {
+    font-size: 12px;
+    color: #777;
+    padding: 0 4px;
+}
+
+button {
+    padding: 12px 22px;
+    font-size: 16px;
+    border: 2px solid #222;
+    background: #222;
+    color: #fff;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0b6e4f;
+    border-color: #0b6e4f;
+}
+
+#status {
+    min-height: 20px;
+    color: #555;
+    font-size: 14px;
+}
+
+#results {
+    columns: 4 240px;
+    column-gap: 14px;
+}
+
+.card {
+    margin: 0 0 14px;
+    break-inside: avoid;
+    background: #fff;
+    border: 1px solid #e3e3dc;
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    cursor: zoom-in;
+    transition: opacity 0.2s;
+}
+
+.card img:hover {
+    opacity: 0.85;
+}
+
+.card figcaption {
+    padding: 6px 10px;
+    font-size: 13px;
+    color: #666;
+}
+
+.card a {
+    color: #0b6e4f;
+}
+
+/* full photo viewer */
+#viewer {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.85);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+#viewer[hidden] {
+    display: none;
+}
+
+#viewer figure {
+    margin: 0;
+    text-align: center;
+}
+
+#viewer img {
+    max-width: 90vw;
+    max-height: 80vh;
+}
+
+#viewer figcaption,
+#viewer .hint {
+    color: #ddd;
+    font-size: 14px;
+}
+
+#viewer .hint {
+    color: #999;
+}
